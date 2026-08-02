@@ -146,8 +146,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Nissan SUV',
     service: 'Interior Sanctuary Revival',
-    beforeImage: '/src/assets/images/copes2.jpg',
-    afterImage: '/src/assets/images/copes1.jpg',
+    beforeImage: '/images/copes2.jpg',
+    afterImage: '/images/copes1.jpg',
     notes: 'Removed deep dust buildup from steering controls, gauge cluster & leather trim.'
   },
   {
@@ -156,8 +156,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Nissan SUV',
     service: 'Interior Sanctuary Revival',
-    beforeImage: '/src/assets/images/copes4.jpg',
-    afterImage: '/src/assets/images/copes3.jpg',
+    beforeImage: '/images/copes4.jpg',
+    afterImage: '/images/copes3.jpg',
     notes: 'Full vacuum and hot extraction removed embedded debris, white specks & pet hair.'
   },
   {
@@ -166,8 +166,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Nissan SUV',
     service: 'The Ultimate Full Detail',
-    beforeImage: '/src/assets/images/copes6.jpg',
-    afterImage: '/src/assets/images/copes5.jpg',
+    beforeImage: '/images/copes6.jpg',
+    afterImage: '/images/copes5.jpg',
     notes: 'Sanitized cup holders, drive selector dial, and restored glossy black panel finish.'
   },
   {
@@ -176,8 +176,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Ford Truck',
     service: 'Interior Sanctuary Revival',
-    beforeImage: '/src/assets/images/copes9.jpg',
-    afterImage: '/src/assets/images/truck_dash_after_1785697001996.jpg',
+    beforeImage: '/images/copes9.jpg',
+    afterImage: '/images/truck_dash_after_1785697001996.jpg',
     notes: 'Blow-out of air vents and full dashboard dust removal with UV protective finish.'
   }
 ];

@@ -81,14 +81,6 @@ export const Header: React.FC<HeaderProps> = ({
 
         {/* Desktop Quick Actions */}
         <div className="hidden md:flex items-center gap-2">
-          <a
-            href={`tel:${BUSINESS_INFO.phoneRaw}`}
-            className="flex items-center gap-1.5 rounded-xl bg-slate-900 px-3 py-2 text-xs font-bold text-slate-200 hover:bg-slate-800 border border-slate-800 transition-all shadow-sm"
-          >
-            <Phone className="h-3.5 w-3.5 text-emerald-400" />
-            <span>(765) 634-7056</span>
-          </a>
-
           <button
             onClick={onOpenQuote}
             className="flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-red-600 to-red-500 px-4 py-2 text-xs font-black text-white shadow-lg shadow-red-600/30 hover:brightness-110 transition-all cursor-pointer"
@@ -110,14 +102,6 @@ export const Header: React.FC<HeaderProps> = ({
 
         {/* Mobile Header CTA + Menu Toggle */}
         <div className="flex md:hidden items-center gap-1.5">
-          <a
-            href={`tel:${BUSINESS_INFO.phoneRaw}`}
-            className="flex h-9 items-center justify-center gap-1 rounded-xl bg-emerald-600 px-2.5 text-xs font-bold text-white shadow-md active:scale-95 transition-all"
-          >
-            <Phone className="h-3.5 w-3.5" />
-            <span>Call</span>
-          </a>
-
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white border border-slate-800 active:scale-95"

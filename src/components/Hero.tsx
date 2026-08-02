@@ -27,7 +27,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuote }) => {
               initial={{ scale: 1.15 }}
               animate={{ scale: 1.05 }}
               transition={{ duration: 10, repeat: Infinity, repeatType: "reverse", ease: "easeInOut" }}
-              src="/src/assets/images/hero_car_detail_1785682949141.jpg"
+              src="/images/hero_car_detail_1785682949141.jpg"
               alt="Cope's Auto Detail Car Wash & Detailing"
               className="h-full w-full object-cover object-center opacity-40 filter brightness-90 saturate-125"
               referrerPolicy="no-referrer"
