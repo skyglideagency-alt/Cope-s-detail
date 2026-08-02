@@ -1,0 +1,6 @@
+{
+  "name": "Cope's Auto Detail",
+  "description": "Mobile-focused single page lead generation site for Cope's Auto Detail with liquid glass aesthetics, before and after showcase, instant booking estimator, and photo upload guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
