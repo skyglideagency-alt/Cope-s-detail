@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, Sparkles, ChevronRight } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessData';
 import { motion } from 'motion/react';
+import heroCarDetailImg from '../assets/images/hero_car_detail_1785682949141.jpg';
 
 interface HeroProps {
   onOpenQuote: () => void;
@@ -27,7 +28,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuote }) => {
               initial={{ scale: 1.15 }}
               animate={{ scale: 1.05 }}
               transition={{ duration: 10, repeat: Infinity, repeatType: "reverse", ease: "easeInOut" }}
-              src="/images/hero_car_detail_1785682949141.jpg"
+              src={heroCarDetailImg}
               alt="Cope's Auto Detail Car Wash & Detailing"
               className="h-full w-full object-cover object-center opacity-40 filter brightness-90 saturate-125"
               referrerPolicy="no-referrer"

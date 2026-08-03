@@ -1,4 +1,12 @@
 import { ServicePackage, VehicleType, BeforeAfterPair, ReviewItem } from '../types';
+import copes1 from '../assets/images/copes1.jpg';
+import copes2 from '../assets/images/copes2.jpg';
+import copes3 from '../assets/images/copes3.jpg';
+import copes4 from '../assets/images/copes4.jpg';
+import copes5 from '../assets/images/copes5.jpg';
+import copes6 from '../assets/images/copes6.jpg';
+import copes9 from '../assets/images/copes9.jpg';
+import truckDashAfter from '../assets/images/truck_dash_after_1785697001996.jpg';
 
 export const BUSINESS_INFO = {
   name: "Cope's Auto Detail",
@@ -146,8 +154,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Nissan SUV',
     service: 'Interior Sanctuary Revival',
-    beforeImage: '/images/copes2.jpg',
-    afterImage: '/images/copes1.jpg',
+    beforeImage: copes2,
+    afterImage: copes1,
     notes: 'Removed deep dust buildup from steering controls, gauge cluster & leather trim.'
   },
   {
@@ -156,8 +164,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Nissan SUV',
     service: 'Interior Sanctuary Revival',
-    beforeImage: '/images/copes4.jpg',
-    afterImage: '/images/copes3.jpg',
+    beforeImage: copes4,
+    afterImage: copes3,
     notes: 'Full vacuum and hot extraction removed embedded debris, white specks & pet hair.'
   },
   {
@@ -166,8 +174,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Nissan SUV',
     service: 'The Ultimate Full Detail',
-    beforeImage: '/images/copes6.jpg',
-    afterImage: '/images/copes5.jpg',
+    beforeImage: copes6,
+    afterImage: copes5,
     notes: 'Sanitized cup holders, drive selector dial, and restored glossy black panel finish.'
   },
   {
@@ -176,8 +184,8 @@ export const INITIAL_BEFORE_AFTER_ITEMS: BeforeAfterPair[] = [
     category: 'Interior Revival',
     vehicle: 'Ford Truck',
     service: 'Interior Sanctuary Revival',
-    beforeImage: '/images/copes9.jpg',
-    afterImage: '/images/truck_dash_after_1785697001996.jpg',
+    beforeImage: copes9,
+    afterImage: truckDashAfter,
     notes: 'Blow-out of air vents and full dashboard dust removal with UV protective finish.'
   }
 ];
